@@ -658,7 +658,7 @@ EOF
 "--- PLUGINS ---
 "---------------
 " {{{
-	call plug#begin(stdpath('data') . '\plugged')
+	call plug#begin(stdpath('data') . '/plugged')
 		Plug 'sheerun/vim-polyglot'
 		Plug 'nvim-lualine/lualine.nvim'
 		Plug 'nvim-tree/nvim-web-devicons'
