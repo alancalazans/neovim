@@ -22,7 +22,7 @@ sudo apt update
 sudo apt install neovim-qt
 ```
 
-**4. Abra o Neovim uma vez para seja criado o caminho `~/.local/share/nim`**
+**4. Abra o Neovim para que seja criado o caminho `~/.local/share/nim`**
 
 ```shell
 nvim
