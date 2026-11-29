@@ -48,7 +48,7 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 ```
 > **Nota:** Isso baixará o `plug.vim` para `~/.local/share/nvim/site/autoload/`.
 
-**7. Abra o Neovim mais uma vez e instale os pacotes**
+**7. Abra o Neovim e instale os pacotes**
 
 ```shell
 nvim
