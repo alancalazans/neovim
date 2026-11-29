@@ -1,12 +1,12 @@
 # Neovim e Neovim-QT - Instalar no Debian
 
-**1. Abra o Terminal e entre na pasta Downloads **
+**1. Abra o Terminal e entre na pasta Downloads**
 
 ```shell
 cd ~/Downloads
 ```
 
-**2. Baixe o Neovim compactado extraia e mova para `/opt/nvim`, crie um link do executável em `/usr/local/bin` **
+**2. Baixe o Neovim compactado extraia e mova para `/opt/nvim`, crie um link do executável em `/usr/local/bin`**
 
 ```shell
 curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.tar.gz
