@@ -18,6 +18,7 @@ ln -sf /opt/nvim/bin/nvim /usr/local/bin/
 **3. Instalando o Neovim-QT**
 
 ```shell
+sudo apt update
 sudo apt install neovim-qt
 ```
 
